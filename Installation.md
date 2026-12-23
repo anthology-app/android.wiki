@@ -4,9 +4,9 @@ If there are no stable releases yet, Obtainium has no APK to offer. You can wait
 
 ## Before upgrading
 
-- Keep Anthology installed. An in-place update preserves the app’s local data.
-- To make a backup, open **Settings → Library → Export library**. The JSON file excludes media files, download folders, and device pairing. See [Backups](https://github.com/anthology-app/android/wiki/Settings-and-Local-Data#backups).
-- If you already track Anthology elsewhere, switch its source in Obtainium to the GitHub repository. If you need to add the entry again, remove only the tracking entry and keep the installed app.
+If you installed Anthology from GitHub Releases, update it with Obtainium or download a newer stable APK from the same repository. Android checks that the package name and signing certificate match before applying the update.
+
+To back up your library, open **Settings → Library → Export library**. The JSON file excludes media files, download folders, and device pairing. See [Backups](https://github.com/anthology-app/android/wiki/Settings-and-Local-Data#backups).
 
 ## Install with Obtainium
 

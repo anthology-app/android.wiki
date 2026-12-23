@@ -1,6 +1,6 @@
 ## Android will not install an update
 
-Keep the current installation. Check that the APK is a newer stable version from [Android Releases](https://github.com/anthology-app/android/releases). **Anthology Dev** is a separate package. A signing mismatch is a reason to stop and verify the source. Avoid uninstalling the app to force an update.
+Check that the APK is a newer stable version from [Android Releases](https://github.com/anthology-app/android/releases). The release package is `com.vysp3r.anthology`. **Anthology Dev** has a separate package and library. If Android reports a signing mismatch, stop and verify the download source.
 
 ## Obtainium finds no updates
 
